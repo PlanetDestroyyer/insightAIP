@@ -42,7 +42,6 @@ The system knows what you need to learn BEFORE tackling advanced concepts.`,
 
 📚 Textbooks → Structured lessons & practice
 📝 Research Papers → 4-layer analysis framework
-✍️ Handwritten Notes → Enhanced comprehension
 📊 Slides & Diagrams → Visual learning paths
 
 Each PDF type gets specialized treatment. For academic papers, we apply our proprietary 4-layer framework (Triage, BLUF, Deep Dive, Critical Analysis) to maximize understanding.`,
