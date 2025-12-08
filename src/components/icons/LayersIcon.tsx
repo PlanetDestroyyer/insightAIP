@@ -24,8 +24,8 @@ export function LayersIcon() {
               opacity: 0.4 + (i * 0.15),
             }}
             whileHover={{
-              y: i * 20,
-              x: i * 10,
+              y: i * 12,
+              x: i * 6,
               opacity: 1,
               transition: { duration: 0.3 },
             }}

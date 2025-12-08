@@ -99,35 +99,6 @@ export function TimelineSection() {
             ))}
           </div>
         </div>
-
-        {/* Bottom CTA */}
-        <motion.div
-          className="mt-20 md:mt-24 flex justify-center"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.4 }}
-        >
-          <motion.button
-            className="px-10 md:px-12 py-4 md:py-5 rounded-2xl text-white text-lg md:text-xl touch-target"
-            style={{
-              background: 'linear-gradient(90deg, #10b981 0%, #06b6d4 50%, #2563eb 100%)',
-              boxShadow: '0 0 40px rgba(6,182,212,0.4)',
-              fontFamily: "'Inter', system-ui, sans-serif",
-              fontWeight: 600,
-              minHeight: '48px',
-            }}
-            whileHover={{
-              y: -3,
-              boxShadow: '0 0 60px rgba(6,182,212,0.6)',
-            }}
-            whileTap={{ scale: 0.98 }}
-            transition={{ duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
-            aria-label="Start your learning journey"
-          >
-            Start Your Journey
-          </motion.button>
-        </motion.div>
       </div>
     </section>
   );

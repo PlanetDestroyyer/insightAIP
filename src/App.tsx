@@ -2,10 +2,8 @@ import { HeroSection } from './components/HeroSection';
 import { ProblemSection } from './components/ProblemSection';
 import { DifferentiationSection } from './components/DifferentiationSection';
 import { TimelineSection } from './components/TimelineSection';
-import { BentoGrid } from './components/BentoGrid';
 import { ComparisonTable } from './components/ComparisonTable';
 import { WaitlistSection } from './components/WaitlistSection';
-import { FinalCTA } from './components/FinalCTA';
 import { Footer } from './components/Footer';
 import { Particles } from './components/Particles';
 import { HorizontalScroll } from './components/HorizontalScroll';
@@ -36,20 +34,12 @@ export default function App() {
       <TimelineSection />
     </ScrollSection>,
     
-    <ScrollSection key="bento">
-      <BentoGrid />
-    </ScrollSection>,
-    
     <ScrollSection key="comparison">
       <ComparisonTable />
     </ScrollSection>,
     
     <ScrollSection key="waitlist">
       <WaitlistSection />
-    </ScrollSection>,
-    
-    <ScrollSection key="final-cta">
-      <FinalCTA />
       <Footer />
     </ScrollSection>,
   ];

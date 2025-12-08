@@ -1,5 +1,4 @@
 import { motion } from 'motion/react';
-import { ArrowRight } from 'lucide-react';
 import { ReactNode } from 'react';
 
 interface DifferentiationCardProps {
@@ -11,13 +10,7 @@ interface DifferentiationCardProps {
   };
   title: string;
   description: string;
-  codeSnippet?: string;
-  visual?: ReactNode;
   metric: string;
-  link: {
-    text: string;
-    color: string;
-  };
   index: number;
 }
 
@@ -26,10 +19,7 @@ export function DifferentiationCard({
   badge,
   title,
   description,
-  codeSnippet,
-  visual,
   metric,
-  link,
   index,
 }: DifferentiationCardProps) {
   const badgeColors = {
@@ -62,7 +52,7 @@ export function DifferentiationCard({
       }}
     >
       {/* Icon */}
-      <div className="flex justify-center">
+      <div className="flex justify-center mb-4">
         {icon}
       </div>
 
@@ -92,42 +82,6 @@ export function DifferentiationCard({
         {description}
       </div>
 
-      {/* Code snippet or visual */}
-      {codeSnippet && (
-        <div 
-          className="p-5 rounded-xl"
-          style={{
-            background: 'rgba(0,0,0,0.4)',
-            border: '1px solid rgba(255,255,255,0.08)',
-          }}
-        >
-          <pre className="text-sm overflow-x-auto">
-            <code style={{ fontFamily: 'JetBrains Mono, monospace' }}>
-              <span style={{ color: '#06b6d4' }}>if</span>{' '}
-              <span style={{ color: '#ffffff' }}>(student.pattern_recognition {'>'} </span>
-              <span style={{ color: '#f97316' }}>85</span>
-              <span style={{ color: '#ffffff' }}>) {'{'}</span>
-              {'\n  '}
-              <span style={{ color: '#ffffff' }}>content.visual_aids = </span>
-              <span style={{ color: '#10b981' }}>&quot;advanced&quot;</span>
-              <span style={{ color: '#ffffff' }}>;</span>
-              {'\n  '}
-              <span style={{ color: '#ffffff' }}>content.pace = </span>
-              <span style={{ color: '#10b981' }}>&quot;accelerated&quot;</span>
-              <span style={{ color: '#ffffff' }}>;</span>
-              {'\n'}
-              <span style={{ color: '#ffffff' }}>{'}'}</span>
-            </code>
-          </pre>
-        </div>
-      )}
-
-      {visual && (
-        <div>
-          {visual}
-        </div>
-      )}
-
       {/* Metric */}
       <div 
         className="text-lg text-center py-4"
@@ -139,17 +93,6 @@ export function DifferentiationCard({
       >
         {metric}
       </div>
-
-      {/* Link */}
-      <motion.a
-        href="#"
-        className="flex items-center justify-center gap-2 text-sm group/link"
-        style={{ color: link.color }}
-        whileHover={{ gap: '12px' }}
-      >
-        <span>{link.text}</span>
-        <ArrowRight size={16} />
-      </motion.a>
     </motion.div>
   );
 }

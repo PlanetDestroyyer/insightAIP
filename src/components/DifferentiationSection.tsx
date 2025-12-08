@@ -2,17 +2,15 @@ import { motion } from 'motion/react';
 import { DifferentiationCard } from './DifferentiationCard';
 import { CognitiveIcon } from './icons/CognitiveIcon';
 import { NetworkIcon } from './icons/NetworkIcon';
-import { LayersIcon } from './icons/LayersIcon';
-import { FlowchartVisual } from './visuals/FlowchartVisual';
-import { LayersVisual } from './visuals/LayersVisual';
+import { AdaptiveIcon } from './icons/AdaptiveIcon';
 
 export function DifferentiationSection() {
   const cards = [
     {
       icon: <CognitiveIcon />,
-      badge: { emoji: '🔬', text: 'Proprietary Algorithm', color: 'blue' },
+      badge: { emoji: '🎯', text: 'Cognitive Profiling', color: 'blue' },
       title: 'Cognitive Assessment Engine',
-      description: `15-minute multi-domain IQ assessment analyzes:
+      description: `15-minute multi-domain assessment analyzes:
 • Pattern recognition speed
 • Logical reasoning depth
 • Mathematical fluency
@@ -20,16 +18,11 @@ export function DifferentiationSection() {
 • Verbal processing
 
 Your cognitive profile becomes your 'Learning DNA' that adapts every piece of content you see.`,
-      codeSnippet: `if (student.pattern_recognition > 85) {
-  content.visual_aids = "advanced";
-  content.pace = "accelerated";
-}`,
       metric: '87% more engagement than non-personalized content',
-      link: { text: 'See sample assessment →', color: '#06b6d4' },
     },
     {
       icon: <NetworkIcon />,
-      badge: { emoji: '🎯', text: 'Smart Prerequisites', color: 'cyan' },
+      badge: { emoji: '🗺️', text: 'Smart Prerequisites', color: 'cyan' },
       title: 'Adaptive Curriculum Mapping',
       description: `Not a flat list of topics. InsightAIP builds:
 • Visual mindmaps with prerequisite chains
@@ -39,38 +32,21 @@ Your cognitive profile becomes your 'Learning DNA' that adapts every piece of co
 • Cross-topic connection mapping
 
 The system knows what you need to learn BEFORE tackling advanced concepts.`,
-      visual: <FlowchartVisual />,
       metric: '3.2x faster concept mastery vs. linear learning',
-      link: { text: 'Explore learning paths →', color: '#06b6d4' },
     },
     {
-      icon: <LayersIcon />,
-      badge: { emoji: '📚', text: 'Academic-Grade Analysis', color: 'orange' },
-      title: '4-Layer Research Framework',
-      description: `Our unique system for academic papers:
+      icon: <AdaptiveIcon />,
+      badge: { emoji: '📄', text: 'Context-Aware Processing', color: 'orange' },
+      title: 'Adaptive Content Intelligence',
+      description: `Our AI adapts to different content types:
 
-Layer 1: TRIAGE
-• Category identification
-• Quick skip/skim/deep-dive decision
-• Time estimate
+📚 Textbooks → Structured lessons & practice
+📝 Research Papers → 4-layer analysis framework
+✍️ Handwritten Notes → Enhanced comprehension
+📊 Slides & Diagrams → Visual learning paths
 
-Layer 2: BLUF (Bottom Line Up Front)
-• One-sentence contribution
-• Significance & novelty
-
-Layer 3: DEEP DIVE
-• Methodology breakdown
-• Key findings synthesis
-
-Layer 4: CRITICAL ANALYSIS
-• Limitations & gaps
-• Replicability score
-• Future research directions
-
-Goes WAY beyond 'summarize this paper'.`,
-      visual: <LayersVisual />,
-      metric: 'Students read 5x more papers with full comprehension',
-      link: { text: 'Try paper analyzer →', color: '#f97316' },
+Each PDF type gets specialized treatment. For academic papers, we apply our proprietary 4-layer framework (Triage, BLUF, Deep Dive, Critical Analysis) to maximize understanding.`,
+      metric: 'Students process 5x more content with full comprehension',
     },
   ];
 

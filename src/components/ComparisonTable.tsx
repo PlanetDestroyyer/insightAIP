@@ -5,7 +5,7 @@ export function ComparisonTable() {
   const features = [
     {
       feature: 'Cognitive assessment',
-      insightAIP: 'Proprietary IQ test',
+      insightAIP: 'Assessment test',
       genericAI: 'No assessment',
     },
     {
@@ -218,7 +218,7 @@ export function ComparisonTable() {
           viewport={{ once: true }}
           transition={{ delay: 0.6 }}
         >
-          InsightAIP is a complete learning OS. ChatGPT is a chat interface.
+          InsightAIP is a complete learning OS. Others are chat interfaces.
         </motion.div>
       </div>
     </section>
