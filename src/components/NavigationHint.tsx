@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from 'motion/react';
 import { useState, useEffect } from 'react';
-import { ArrowRight, ArrowDown } from 'lucide-react';
+import { ArrowUp, ArrowDown, ArrowLeft, ArrowRight } from 'lucide-react';
 
 export function NavigationHint() {
   const [isVisible, setIsVisible] = useState(false);
@@ -71,7 +71,28 @@ export function NavigationHint() {
               </h3>
 
               <div className="grid grid-cols-2 gap-4">
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3 justify-center">
+                  <div
+                    className="p-2 rounded-lg"
+                    style={{
+                      background: 'rgba(37, 99, 235, 0.2)',
+                      border: '1px solid rgba(37, 99, 235, 0.3)',
+                    }}
+                  >
+                    <ArrowUp size={20} style={{ color: '#2563eb' }} />
+                  </div>
+                  <span
+                    style={{
+                      color: '#94a3b8',
+                      fontFamily: "'Inter', system-ui, sans-serif",
+                      fontSize: '14px',
+                    }}
+                  >
+                    Previous
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-3 justify-center">
                   <div
                     className="p-2 rounded-lg"
                     style={{
@@ -88,11 +109,32 @@ export function NavigationHint() {
                       fontSize: '14px',
                     }}
                   >
-                    Scroll
+                    Next
                   </span>
                 </div>
 
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3 justify-center">
+                  <div
+                    className="p-2 rounded-lg"
+                    style={{
+                      background: 'rgba(37, 99, 235, 0.2)',
+                      border: '1px solid rgba(37, 99, 235, 0.3)',
+                    }}
+                  >
+                    <ArrowLeft size={20} style={{ color: '#2563eb' }} />
+                  </div>
+                  <span
+                    style={{
+                      color: '#94a3b8',
+                      fontFamily: "'Inter', system-ui, sans-serif",
+                      fontSize: '14px',
+                    }}
+                  >
+                    Previous
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-3 justify-center">
                   <div
                     className="p-2 rounded-lg"
                     style={{
@@ -109,37 +151,7 @@ export function NavigationHint() {
                       fontSize: '14px',
                     }}
                   >
-                    Arrow Keys
-                  </span>
-                </div>
-
-                <div className="flex items-center gap-3 col-span-2 justify-center">
-                  <div
-                    className="px-3 py-2 rounded-lg"
-                    style={{
-                      background: 'rgba(37, 99, 235, 0.2)',
-                      border: '1px solid rgba(37, 99, 235, 0.3)',
-                    }}
-                  >
-                    <span
-                      style={{
-                        color: '#2563eb',
-                        fontFamily: "'Inter', system-ui, sans-serif",
-                        fontSize: '12px',
-                        fontWeight: 600,
-                      }}
-                    >
-                      •••
-                    </span>
-                  </div>
-                  <span
-                    style={{
-                      color: '#94a3b8',
-                      fontFamily: "'Inter', system-ui, sans-serif",
-                      fontSize: '14px',
-                    }}
-                  >
-                    Click Navigation Dots
+                    Next
                   </span>
                 </div>
               </div>
@@ -152,7 +164,7 @@ export function NavigationHint() {
                   fontSize: '12px',
                 }}
               >
-                Experience slides like never before
+                Use arrow keys or navigation to move between pages
               </p>
             </div>
           </div>
